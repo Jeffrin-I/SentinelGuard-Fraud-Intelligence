@@ -2,14 +2,20 @@
 
 An end-to-end machine learning fraud detection platform built with **XGBoost**, **SHAP**, and **Streamlit** to score banking transactions in real time (<100ms) while providing regulatory-compliant explainability.
 
-## 🚀 Key Results & Benchmarks
-* **Fraud Recall:** `87.0%` (Target: >80%)
-* **False Positive Rate:** `0.07%` (Target: <5%)
-* **ROC-AUC Score:** `0.9847`
-* **PR-AUC Score:** `0.8663`
+🔴 **Live Interactive App:** [Launch SentinelGuard on Streamlit Cloud](https://sentinelguard-fraud-intelligence.streamlit.app/)
 
-## 🖥️ Live Dashboard Preview
-![SentinelGuard Dashboard](demo_screenshot.png)
+---
+
+## 🚀 Key Results & Benchmarks
+- **Fraud Recall:** `87.0%` (Target: >80%)
+- **False Positive Rate:** `0.07%` (Target: <5%)
+- **ROC-AUC Score:** `0.9847`
+- **PR-AUC Score:** `0.8663`
+
+## 📊 Explainable AI (SHAP) Insights
+| Global Feature Importance (Beeswarm) | Single Fraud Transaction Breakdown (Waterfall) |
+| :---: | :---: |
+| ![SHAP Summary](shap_summary.png) | ![SHAP Waterfall](shap_fraud_example.png) |
 
 ## 🧠 Architecture & Features
 1. **Imbalanced Learning:** Native class-imbalance weighting (`scale_pos_weight`) in XGBoost trained on 284,807 credit card transactions (<0.2% fraud rate).
